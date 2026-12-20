@@ -1,5 +1,5 @@
 ! Title: china-adblock aggregated
-! Updated: 2026-12-19T22:54:44Z
+! Updated: 2026-12-20T01:46:19Z
 ! Count: 117143
 ! Homepage: (this repo)
 ||0.myikas.com^
