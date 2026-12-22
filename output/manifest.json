@@ -1,21 +1,21 @@
 {
-  "updated_utc": "2026-12-22T19:04:39Z",
-  "unique_block_domains": 117928,
+  "updated_utc": "2026-12-22T23:46:27Z",
+  "unique_block_domains": 118146,
   "allow_domains": 64,
   "sources": [
     {
       "name": "anti-AD",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt",
-      "lines": 111218,
-      "block": 111214,
+      "lines": 112195,
+      "block": 112191,
       "allow": 0,
       "ok": true
     },
     {
       "name": "Cats-Team/AdRules",
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock.txt",
-      "lines": 137556,
-      "block": 74940,
+      "lines": 137700,
+      "block": 75077,
       "allow": 34,
       "ok": true
     },
