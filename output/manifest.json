@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-25T22:41:45Z",
-  "unique_block_domains": 118481,
+  "updated_utc": "2026-12-26T02:51:32Z",
+  "unique_block_domains": 118353,
   "allow_domains": 63,
   "sources": [
     {
       "name": "anti-AD",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt",
-      "lines": 112195,
-      "block": 112191,
+      "lines": 113046,
+      "block": 113042,
       "allow": 0,
       "ok": true
     },
