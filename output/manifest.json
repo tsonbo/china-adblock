@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-26T20:44:11Z",
-  "unique_block_domains": 105442,
-  "allow_domains": 1,
+  "updated_utc": "2026-12-27T00:31:26Z",
+  "unique_block_domains": 118637,
+  "allow_domains": 63,
   "sources": [
     {
       "name": "anti-AD",
@@ -13,19 +13,19 @@
     },
     {
       "name": "Cats-Team/AdRules",
-      "url": null,
-      "lines": 0,
-      "block": 0,
-      "allow": 0,
-      "ok": false
+      "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock.txt",
+      "lines": 136566,
+      "block": 73876,
+      "allow": 33,
+      "ok": true
     },
     {
       "name": "ADgk",
-      "url": null,
-      "lines": 0,
-      "block": 0,
-      "allow": 0,
-      "ok": false
+      "url": "https://raw.githubusercontent.com/banbendalao/ADgk/master/ADgk.txt",
+      "lines": 9158,
+      "block": 3034,
+      "allow": 29,
+      "ok": true
     },
     {
       "name": "xinggsf-Adblock-Plus-Rule",
