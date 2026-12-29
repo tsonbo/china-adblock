@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-29T08:01:36Z",
-  "unique_block_domains": 119778,
-  "allow_domains": 63,
+  "updated_utc": "2026-12-29T16:23:17Z",
+  "unique_block_domains": 119898,
+  "allow_domains": 62,
   "sources": [
     {
       "name": "anti-AD",
@@ -14,9 +14,9 @@
     {
       "name": "Cats-Team/AdRules",
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock.txt",
-      "lines": 137732,
-      "block": 75033,
-      "allow": 33,
+      "lines": 137540,
+      "block": 74749,
+      "allow": 32,
       "ok": true
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "xinggsf-Adblock-Plus-Rule",
       "url": "https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt",
-      "lines": 1249,
+      "lines": 1254,
       "block": 81,
       "allow": 1,
       "ok": true
