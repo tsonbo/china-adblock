@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-31T00:58:15Z",
-  "unique_block_domains": 120390,
+  "updated_utc": "2026-12-31T07:50:29Z",
+  "unique_block_domains": 120107,
   "allow_domains": 62,
   "sources": [
     {
@@ -14,8 +14,8 @@
     {
       "name": "Cats-Team/AdRules",
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock.txt",
-      "lines": 138036,
-      "block": 75177,
+      "lines": 137664,
+      "block": 74816,
       "allow": 32,
       "ok": true
     },
